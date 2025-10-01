@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Botonera con lista</title>
+  <style>
+    body {
+      font-family: Calibri, sans-serif;
+      background: url("fondo.png"); /* fondo con rayas */
+      text-align: center;
+    }
+
+    h1 {
+      color: #FE2E9A; /* rosa */
+    }
+
+    h2 {
+      color: #6A0888; /* violeta oscuro */
+      text-align: left;
+      margin-left: 20px;
+    }
+
+    /* Menu superior */
+    ul:first-of-type {
+      list-style: none;
+      padding: 0;
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    ul:first-of-type li {
+      margin: 5px;
+    }
+
+    ul:first-of-type a {
+      display: inline-block;
+      padding: 15px 25px;
+      background-color: #F3F781; /* amarillo */
+      color: #FF4000; /* naranja/rojo */
+      text-decoration: none;
+      border: 1px solid #FFBF00; /* borde dorado */
+      font-weight: bold;
+    }
+
+    /* Botones laterales (productos) */
+    ul:last-of-type {
+      list-style: none;
+      padding: 0;
+      margin: 20px;
+      text-align: left;
+    }
+
+    ul:last-of-type li {
+      margin: 10px 0;
+    }
+
+    ul:last-of-type a {
+      display: block;
+      width: 150px;
+      padding: 10px;
+      background-color: #F5A9E1; /* rosa claro */
+      border: 1px dashed #BF00FF; /* violeta */
+      color: #6A0888; /* violeta oscuro */
+      font-weight: bold;
+      text-decoration: none;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Ejercicio Estilos - Unidad 2</h1>
+  <h2>Botoneras con listas</h2>
+  
+  <!-- Menu superior -->
+  <ul>
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#">Quienes Somos</a></li>
+    <li><a href="#">Productos</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+
+  <!-- Botonera de productos -->
+  <ul>
+    <li><a href="#">Producto 1</a></li>
+    <li><a href="#">Producto 2</a></li>
+    <li><a href="#">Producto 3</a></li>
+  </ul>
+</body>
+</html>
+
